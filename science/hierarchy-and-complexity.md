@@ -1,6 +1,6 @@
 # Copy hierarchy and complexity
 
-The generator-rank bound in the [copy cost theorem](copy-cost.md) is tight. Deciding whether a second copy is needed is NP-complete under the promise that two copies always suffice.
+The generator-rank bound in the [copy cost theorem](copy-cost.md) is tight. Deciding whether one copy suffices is NP-complete, even on inputs that admit a two-copy protocol.
 
 ## An unbounded hierarchy
 
@@ -12,7 +12,7 @@ H_0=\sum_{j=1}^k e_{2j-1}\wedge e_{2j}.
 
 In the dual basis, assign $`q_a=q_b=e_1^*\wedge e_2^*`$ to the two target stations. For each of the following forms introduce two one-qubit helper stations with that form.
 
-- Include the coordinate form $`e_i^*\wedge e_j^*`$ for every $`i<j`$ except the matched pairs $`(2\ell-1,2\ell)`$.
+- Include the coordinate form $`e_i^*\wedge e_j^*`$ for each pair of indices in increasing order except the matched pairs $`(2\ell-1,2\ell)`$.
 - For each $`j=1,\dots,k-1`$, include $`(e_{2j-1}^*+e_{2j+1}^*)\wedge(e_{2j}^*+e_{2j+2}^*)`$.
 
 A single-qubit station with form $`f\wedge g`$ is realized by assigning binary Pauli coordinates $`(f(u),g(u))`$ to stabilizer label $`u`$ at that station. The sum of the station forms vanishes because they occur in pairs. The resulting global Pauli generators commute. Their independence follows because the single-qubit coordinate functionals span $`V^*`$, by the nonmatched coordinate forms for $`k\ge2`$ and by the target form when $`k=1`$. Independent commuting Hermitian generators exclude $`-I`$ from their generated group.
