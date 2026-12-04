@@ -3,7 +3,7 @@
 Use the [network model](model.md) with stabilizer-label space $V=\mathbb F_2^m$, local commutation map $Q:\Lambda^2V\to\mathbb F_2^N$, and target vector $\tau=e_a+e_b$. The minimum number of copies for exact Bell localization by stabilizer LOCC is
 
 $$
-k_{\min}=\frac12\min\bigl\{\operatorname{rank}(H): H\in\Lambda^2V, Q(H)=\tau\bigr\}.
+k_{\min}=\frac12\min\bigl\{\mathrm{rank}(H): H\in\Lambda^2V, Q(H)=\tau\bigr\}.
 $$
 
 If the affine system is inconsistent, exact localization is impossible. Every finite value is attained deterministically. The lower bound applies to arbitrary adaptive stabilizer LOCC and to every success branch of nonzero probability.

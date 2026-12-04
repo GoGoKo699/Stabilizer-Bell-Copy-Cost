@@ -48,7 +48,7 @@ Let $x,y$ be the hidden computational-basis bits of lost vertices $6,7$. The sur
 
 Suppose a successful arbitrary LOCC branch yields a pure entangled target state. The success map, including discarding at helpers, has a separable Kraus decomposition. We can inspect a nonzero product Kraus term because purity of the target state forces each such term to have output supported on that same pure state. Each helper Kraus factor is a bra on a single input qubit. Each endpoint factor maps one qubit to one qubit and must be invertible for this term to have entanglement. Thus, before the endpoint factors, every nonzero target amplitude matrix in this term must be proportional to one full-rank matrix.
 
-For the two helper leaves set $f_j(t)=\langle m_j|Z^t|+\rangle$ and $D_{j,u}=\operatorname{diag}(f_j(u),f_j(u+1))$ for $j=2,3$, with indices modulo two. Let $W_4$ and $W_5$ be the diagonal matrices of computational-basis coefficients of the two remaining helper bras. Using the Hadamard matrix $F$ to express each path edge, the target amplitude matrix is, up to common normalization,
+For the two helper leaves set $f_j(t)=\langle m_j|Z^t|+\rangle$ and $D_{j,u}=\mathrm{diag}(f_j(u),f_j(u+1))$ for $j=2,3$, with indices modulo two. Let $W_4$ and $W_5$ be the diagonal matrices of computational-basis coefficients of the two remaining helper bras. Using the Hadamard matrix $F$ to express each path edge, the target amplitude matrix is, up to common normalization,
 
 $$
 M_{xy}=D_{3,x}F W_4 D_{2,x+y}F W_5F Z^y.

@@ -1,0 +1,16 @@
+# Stabilizer Bell Copy Cost
+
+> Exact copy cost for one specified Bell pair from identical known mixed stabilizer states, with separated stations and station-local stabilizer processing.
+
+- [Overview](README.md)
+- [Model and supplied resources](science/model.md)
+- [Alternating-rank theorem, local compiler, adaptive converse and cut criterion](science/copy-cost.md)
+- [Two-pentagon flagged-loss example, arbitrary local-operations converse and non-Pauli mixed witness](science/erasure-example.md)
+- [Tight unbounded hierarchy and one-versus-two-copy decision hardness](science/hierarchy-and-complexity.md)
+- [Primary literature and attribution](references/RELATED_WORK.md)
+- [Gottesman anchor and bridge](learning/GOTTESMAN_BRIDGE.md)
+- [Worked two-copy circuit](learning/TUTORIAL.md)
+- [Milestone map](learning/MILESTONES.md)
+- [Compiler and finite checks](verification/README.md)
+
+The unrestricted local-operations copy optimum is established for the eight-vertex loss instance. The general exact minimum and decision hardness are for stabilizer operations. Distinguish exact pure Bell localization from producing an entangled mixed state.

@@ -21,7 +21,7 @@ $$
 When a known set $L$ of qubits is lost, trace out $L$. In the stabilizer expansion, terms with a nonidentity factor on $L$ have zero partial trace. The remaining state is the normalized stabilizer projector whose group is the surviving restriction of
 
 $$
-\left\{\prod_v K_v^{u_v} : u\in\mathbb F_2^n, 
+\left\{\prod_v K_v^{u_v} : u\in\mathbb F_2^n,
  \left.\prod_v K_v^{u_v}\right|_L=I\right\}.
 $$
 
