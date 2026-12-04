@@ -6,12 +6,12 @@ The educational anchor is Daniel Gottesman, *Stabilizer Codes and Quantum Error 
 
 | Section | Printed pages | Connection |
 | --- | --- | --- |
-| `3.2, The General Stabilizer Code | 18–21 | A commuting Pauli group defines a shared eigenspace. The supplied state is the normalized projector onto that space. |
-| `3.4, Alternate Languages for Stabilizers | 23–25 | Binary Pauli coordinates turn multiplication into addition and commutation into a bilinear form. Read equation (3.23) for the commutation test. |
-| `5.3, Transformations of the Stabilizer | 40–44 | Operations that normalize the Pauli group conjugate one stabilizer description into another. |
-| `5.4, The Effects of Measurements | 44–46 | The measurement outcome fixes the sign of a new generator. The premeasurement subgroup commuting with the measured Pauli survives the update. |
+| 3.2, The General Stabilizer Code | 18–21 | A commuting Pauli group defines a shared eigenspace. The supplied state is the normalized projector onto that space. |
+| 3.4, Alternate Languages for Stabilizers | 23–25 | Binary Pauli coordinates turn multiplication into addition and commutation into a bilinear form. Read equation (3.23) for the commutation test. |
+| 5.3, Transformations of the Stabilizer | 40–44 | Operations that normalize the Pauli group conjugate one stabilizer description into another. |
+| 5.4, The Effects of Measurements | 44–46 | The measurement outcome fixes the sign of a new generator. The premeasurement subgroup commuting with the measured Pauli survives the update. |
 
-Read `3.2 and `3.4 before the [worked example](TUTORIAL.md). Return to `5.3 and `5.4 when following the [protocol and converse](../science/copy-cost.md).
+Read 3.2 and 3.4 before the [worked example](TUTORIAL.md). Return to 5.3 and 5.4 when following the [protocol and converse](../science/copy-cost.md).
 
 ## Translate the notation
 
